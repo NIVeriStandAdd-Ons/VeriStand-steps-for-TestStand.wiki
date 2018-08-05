@@ -1,5 +1,3 @@
-Understanding References 
-=========================
 
 Example sequences to demonstrate the use of references are available in:
 
