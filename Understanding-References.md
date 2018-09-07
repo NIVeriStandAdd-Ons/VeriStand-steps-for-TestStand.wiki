@@ -4,10 +4,10 @@ Example sequences to demonstrate the use of references are available in:
 **\<Public Documents\>\\National Instruments\\NI VeriStand Steps for
 TestStand\\Examples\\References and Subsequences**
 
-All references used by the step types are stored in one of two ways.
+All references used by the step types are stored in one of three ways.
 
-1.  LabVIEW Packed Project Library containing run-time code modules (Run-Time
-    Only)
+1.  Functional Global Variable inside LabVIEW Packed Project Library (Run-Time
+    Code Modules)
 
     1.  Project Reference
 
