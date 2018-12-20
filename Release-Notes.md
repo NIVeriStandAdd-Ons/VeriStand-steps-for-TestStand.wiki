@@ -2,7 +2,7 @@
 
 * **8.1.0**
  1. User can now override VeriStand's installation path using a [configuration file](https://github.com/NIVeriStandAdd-Ons/VeriStand-steps-for-TestStand/wiki/VeriStand-Steps-Configuration-File-Instructions).  
- 1. Fixed memory leak which caused potentially large memory growth using the *Set Channel, Set Multiple Channel, Get Channel, Get Multiple Channel* and 8Start Logging* step types. 
+ 1. Fixed memory leak which caused potentially large memory growth using the *Set Channel, Set Multiple Channel, Get Channel, Get Multiple Channel* and *Start Logging* step types. 
 
 * **8.0.1**
  1. Fixed bug preventing .nipkg from being uninstalled properly in some cases when multiple versions are installed.
